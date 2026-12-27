@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEiElEQVR4nO3dMW7cRhiG4VWQximiuNUJfIQAqVy69QWUO7iLXBrufAefIK3KVAF8hJzAbQwXSZuCAGFE0mqXH2d+DvU8pbXWUpxX/xCiRV9c3lwfYKnvqg+AsQmIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIfF99AL19fvX1oQ9d3f7Y80j24akEdKSbu69R0ul2HtAp3Rz5W0p61J6vgZbVs+5n2L19TqAVF376VEbRQ3Y4gVqMDaPoIXsLqN1Ka+heuwqo9Rpr6K79BNRndTX0PzsJqOe6auhbOwmIKnsIqP9IMIRmwwdUtZYamgwfELUERGTsgGr3EbvYYfSAKCcgIgMHtIUdZAvHUGvggNgCAREREBEBEREQEQERERARAREZOKAt/KrNFo6h1hZ/L+zLu48nvvKfP1+3PJDHnX6oa/np7a+d3/G4DQXUfzFGNJ+ljZR0cXlzXX0MUTqFQ+iHX36veutZeUb110AGT6L87FVuYeVf/D5Mp7FqFJVNoLXqqdpHtrB/favqu7F+C8v1X8ut1VOoJiCbVwslZ7UgoBZfZ8+RsOXx07+hPWxhkz7ruuV6SvQOqOm3SOvVHaKezkNoPxNo0m6Nh6inv70FdGiz0up5SNdbGZ2n6yp3OQZNp9vPFXc4gWb52g9aT08buhvfwlzAWdNIN6fbeUCzU0rSzQJPJaCZSta152sgOhAQEQERERARAREREBEBEREQkSf3g8TV/fX35+pDuMenN+9//vBbhzcS0HLbTGf26c37w+HQOiNb2EIbr2c2ZdSOgJYYpZ5J04YEdLax6pm0a0hA5xmxnkmjhlxE9/Ps9uXdP/z31R/9j2RFJtAZFo+fZ7cv763n+IdW12IImUBtnRjH9LIRp5EJ1NC5o6XbKFqRgFpZVsNwDQmoiaSDsRoSEBEBrS8fIQMNIQEREdDK1hoeowwhAREREBEBEREQEQERERARAa1srTvqo9yZFxARAa0vHx6jjJ+DgAgJqIlkhAw0fg4CamdZB2PVcxBQU+fWMFw9B/+ovrWpiUdvrY+YzkRAZ3jx/GrZb/YcyahnOi0etCCgfsYdM0e4BjrPi+dX1YewUKPnvAjobCM21O4pQQJaYqyGmj5jSkALjdJQ6yeUuYhebmposw988YzEMWxzFPkfCxmDgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIdA2o2x2+J67neTaBiAiISO+A7GKtdT7DJhCRgoAMoXb6n9uaCaShFkrOqi2MSFlAhtC6qs7nxeXNdckbz768+1h7AKOr/Vas38KMokT52aufQDOj6Czl6Uw2FNBMSUdspJvZFgNiIPXXQAxNQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARP4DQwALdP39WmkAAAAASUVORK5CYII=">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAEiElEQVR4nO3dMW7cRhiG4VWQximiuNUJfIQAqVy69QWUO7iLXBrufAefIK3KVAF8hJzAbQwXSZuCAGFE0mqXH2d+DvU8pbXWUpxX/xCiRV9c3lwfYKnvqg+AsQmIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIfF99AL19fvX1oQ9d3f7Y80j24akEdKSbu69R0ul2HtAp3Rz5W0p61J6vgZbVs+5n2L19TqAVF376VEbRQ3Y4gVqMDaPoIXsLqN1Ka+heuwqo9Rpr6K79BNRndTX0PzsJqOe6auhbOwmIKnsIqP9IMIRmwwdUtZYamgwfELUERGTsgGr3EbvYYfSAKCcgIgMHtIUdZAvHUGvggNgCAREREBEBEREQEQERERARAREZOKAt/KrNFo6h1hZ/L+zLu48nvvKfP1+3PJDHnX6oa/np7a+d3/G4DQXUfzFGNJ+ljZR0cXlzXX0MUTqFQ+iHX36veutZeUb110AGT6L87FVuYeVf/D5Mp7FqFJVNoLXqqdpHtrB/favqu7F+C8v1X8ut1VOoJiCbVwslZ7UgoBZfZ8+RsOXx07+hPWxhkz7ruuV6SvQOqOm3SOvVHaKezkNoPxNo0m6Nh6inv70FdGiz0up5SNdbGZ2n6yp3OQZNp9vPFXc4gWb52g9aT08buhvfwlzAWdNIN6fbeUCzU0rSzQJPJaCZSta152sgOhAQEQERERARAREREBEBEREQkSf3g8TV/fX35+pDuMenN+9//vBbhzcS0HLbTGf26c37w+HQOiNb2EIbr2c2ZdSOgJYYpZ5J04YEdLax6pm0a0hA5xmxnkmjhlxE9/Ps9uXdP/z31R/9j2RFJtAZFo+fZ7cv763n+IdW12IImUBtnRjH9LIRp5EJ1NC5o6XbKFqRgFpZVsNwDQmoiaSDsRoSEBEBrS8fIQMNIQEREdDK1hoeowwhAREREBEBEREQEQERERARAa1srTvqo9yZFxARAa0vHx6jjJ+DgAgJqIlkhAw0fg4CamdZB2PVcxBQU+fWMFw9B/+ovrWpiUdvrY+YzkRAZ3jx/GrZb/YcyahnOi0etCCgfsYdM0e4BjrPi+dX1YewUKPnvAjobCM21O4pQQJaYqyGmj5jSkALjdJQ6yeUuYhebmposw988YzEMWxzFPkfCxmDgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICIdA2o2x2+J67neTaBiAiISO+A7GKtdT7DJhCRgoAMoXb6n9uaCaShFkrOqi2MSFlAhtC6qs7nxeXNdckbz768+1h7AKOr/Vas38KMokT52aufQDOj6Czl6Uw2FNBMSUdspJvZFgNiIPXXQAxNQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARP4DQwALdP39WmkAAAAASUVORK5CYII=">
+<link rel="manifest" href="manifest.json">
+<title>Mon reste à dépenser</title>
+<meta name="claude:search" content="Application de suivi de budget personnel. On saisit son revenu du mois et ses dépenses par catégorie, et on voit ce qu’il reste. Interface simple en vert et blanc.">
+<style>
+:root{--bg:#eef4f0;--card:#fff;--ink:#14332a;--mut:#557067;--acc:#0f7b5f;--bad:#b3261e;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1c18;--card:#182b25;--ink:#e6f2ec;--mut:#9fbbb0;--acc:#5fd3ac;--bad:#ff8a80;--on:#0f1c18}}
+:root[data-theme=dark]{--bg:#0f1c18;--card:#182b25;--ink:#e6f2ec;--mut:#9fbbb0;--acc:#5fd3ac;--bad:#ff8a80;--on:#0f1c18}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:30rem;margin:auto;padding:1.25rem}
+h1,h2{font-size:1.05rem;margin:1.5rem 0 .5rem}
+#reste{font-size:3rem;font-weight:800;margin:0;color:var(--acc);overflow-wrap:anywhere}
+.neg#reste{color:var(--bad)}
+p{margin:.25rem 0;color:var(--mut)}
+input,select,button{font:inherit;width:100%;padding:.7rem;border-radius:.5rem;border:1px solid var(--mut);background:var(--card);color:var(--ink);margin-bottom:.5rem}
+button{background:var(--acc);color:var(--on);border:0;font-weight:700}
+.l{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.5rem 0;border-bottom:1px solid #8884}
+.l button{width:auto;margin:0;background:none;color:var(--bad)}
+progress{width:100%;accent-color:var(--acc)}
+.ecran{position:fixed;inset:0;z-index:5;overflow:auto;background:var(--bg);padding:env(safe-area-inset-top,0px) 1.25rem calc(1.25rem + env(safe-area-inset-bottom,0px))}
+.ecran[hidden]{display:none}.ecran>div{max-width:30rem;margin:1rem auto}
+.prem{--bg:#14101f;--card:#241d38;--ink:#fff4d6;--mut:#d8cba6;--acc:#f5c451;--on:#1d1400;color:var(--ink)}
+button.or{background:linear-gradient(135deg,#ffe08a,#e0a526);color:#1d1400}
+.coffre{background:var(--card);border:1px solid #f5c45188;border-radius:1rem;padding:0 1rem 1rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<div style="max-width:30rem;margin:auto;padding:.5rem 1.25rem 0;display:flex;justify-content:flex-end;gap:.5rem">
+<button type="button" style="width:auto;margin:0" onclick="ouvrir('et')">🐷 Tirelire</button>
+<button type="button" class="or" style="width:auto;margin:0" onclick="ouvrir('ep')">👑 Premium</button>
+<button type="button" aria-label="Paramètres" style="width:auto;margin:0;background:var(--card);font-size:1.4rem" onclick="ouvrir('es')">⚙️</button>
+</div>
+<section class="ecran" id="et" hidden><div><button type="button" onclick="ouvrir()">← Retour</button><h1 style="text-align:center">Ma tirelire</h1>
+<p style="font-size:5rem;text-align:center;margin:0" id="cochon">🐷</p><p style="font-size:2rem;text-align:center;font-weight:800" id="tsol" role="status"></p>
+<input id="tbut" type="number" min="1" step="0.01" inputmode="decimal" placeholder="Mon budget à atteindre" aria-label="Mon budget à atteindre">
+<progress id="tbar"></progress><p id="trest" role="status"></p>
+<input id="tm" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Montant à glisser" aria-label="Montant à glisser">
+<button type="button" id="tadd">🪙 Mettre dans la tirelire</button><button type="button" class="or" id="tcas">🔨 Casser la tirelire</button><p id="tmsg" role="status"></p></div></section>
+<section class="ecran" id="es" hidden><div><button type="button" onclick="ouvrir()">← Retour</button><h1>Paramètres</h1>
+<h2><label for="theme">Apparence</label></h2><select id="theme"><option value="">Automatique</option><option value="light">Clair (blanc)</option><option value="dark">Sombre (noir)</option></select></div></section>
+<section class="ecran prem" id="ep" hidden><div><button type="button" onclick="ouvrir()">← Retour</button>
+<p style="font-size:3.5rem;text-align:center;margin:0">👑</p><div id="defi"></div>
+<div class="coffre"><h2>🛒 Puis-je me l’offrir ?</h2><input id="ach" type="number" min="0" inputmode="decimal" placeholder="Prix de l’achat" aria-label="Prix de l’achat"><p id="rep" role="status"></p></div>
+<div class="coffre"><h2>🎯 Plan 50/30/20</h2><p id="plan"></p></div>
+<div class="coffre"><h2>⏰ Factures à payer</h2><input id="fn" placeholder="Ex. : loyer" aria-label="Nom de la facture"><input id="fj" type="number" min="1" max="31" placeholder="Jour du mois (1 à 31)" aria-label="Jour du mois"><button type="button" class="or" id="fadd">Ajouter</button><div id="facts"></div></div>
+<div class="coffre"><h2>📄 Mon rapport du mois</h2><button type="button" class="or" id="rap">Préparer le rapport</button><textarea id="rtxt" rows="6" style="width:100%;font:inherit" aria-label="Rapport" readonly hidden></textarea></div>
+<h1 style="text-align:center">Coffres de rêve</h1>
+<p style="text-align:center">Téléphone, moto, voyage : remplissez votre coffre et regardez votre rêve se rapprocher.</p>
+<input id="rn" placeholder="Mon rêve (ex. : une moto)" aria-label="Nom du rêve"><input id="rp" type="number" min="1" inputmode="decimal" placeholder="Son prix" aria-label="Prix du rêve">
+<button type="button" class="or" id="radd">Créer mon coffre</button><div id="reves"></div></div></section>
+<main>
+<h1>Il vous reste ce mois-ci</h1>
+<p id="reste"></p>
+<p id="total"></p>
+<h2><label for="dev">Devise</label></h2>
+<select id="dev"><option value="EUR">Euro (€)</option><option value="USD">Dollar américain ($)</option><option value="XOF">Franc CFA (Afrique de l’Ouest)</option><option value="XAF"><option value="NGN">Naira (Nigeria)</option><option value="GHS">Cedi (Ghana)</option><option value="GNF">Franc guinéen</option><option value="CDF">Franc congolais</option><option value="MAD">Dirham marocain</option><option value="DZD">Dinar algérien</option><option value="TND">Dinar tunisien</option><option value="KES">Shilling kényan</option><option value="ZAR">Rand sud-africain</option><option value="GBP">Livre sterling</option><option value="CHF">Franc suisse</option><option value="CAD">Dollar canadien</option></select>
+<h2><label for="rev">Revenu du mois</label></h2>
+<input id="rev" type="number" min="0" step="0.01" inputmode="decimal">
+<h2><label for="goal">Objectif d’épargne par mois</label></h2>
+<input id="goal" type="number" min="0" step="0.01" inputmode="decimal">
+<p>Ce montant est mis de côté : il est retiré du reste.</p>
+<h2>Cotisation de groupe</h2>
+<input id="gbut" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Somme à atteindre" aria-label="Somme à atteindre">
+<input id="gqui" placeholder="Nom de la personne" aria-label="Nom de la personne">
+<input id="gm" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Montant versé" aria-label="Montant versé">
+<button type="button" id="gadd">Ajouter la cotisation</button>
+<div id="grp"></div>
+<h2>Dettes</h2>
+<select id="dsens" aria-label="Sens de la dette"><option value="1">On me doit</option><option value="0">Je dois</option></select>
+<input id="dqui" placeholder="Nom de la personne" aria-label="Nom de la personne">
+<input id="dm" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Montant" aria-label="Montant de la dette">
+<button type="button" id="dadd">Ajouter la dette</button>
+<div id="dettes"></div>
+<h2>Nouvelle dépense</h2>
+<form id="f">
+<input id="nom" placeholder="Ex. : courses" aria-label="Nom de la dépense" required>
+<input id="m" type="number" min="0.01" step="0.01" inputmode="decimal" placeholder="Montant" aria-label="Montant" required>
+<select id="c" aria-label="Catégorie"><option>Alimentation</option><option>Logement</option><option>Transport</option><option>Loisirs</option><option>Autre</option></select>
+<label style="display:flex;gap:.5rem;margin-bottom:.5rem"><input id="fixe" type="checkbox" style="width:auto;margin:0">Dépense fixe, à répéter chaque mois</label>
+<button>Ajouter la dépense</button>
+</form>
+<h2>Limites par catégorie</h2>
+<select id="lc" aria-label="Catégorie à limiter"></select>
+<input id="lim" type="number" min="0" step="0.01" inputmode="decimal" placeholder="Limite du mois (vide = aucune)" aria-label="Limite">
+<div id="alert" role="status" style="color:var(--bad);font-weight:700"></div>
+<h2>Par catégorie</h2><div id="cats"></div>
+<h2>Dépenses</h2><div id="list"></div>
+<h2>Mois passés</h2><div id="hist"></div>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+const d0=new Date(),key='budget-'+d0.getFullYear()+'-'+(d0.getMonth()+1);
+const read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))||d}catch(e){return d}};
+const cfg=read('budget-cfg',{goal:0,lim:{},fix:[]});
+let s=read(key,null)||{rev:0,dep:cfg.fix.map(x=>({...x}))};
+const eur=n=>n.toLocaleString('fr-FR',{style:'currency',currency:cfg.dev||'EUR'});
+const el=(t,x)=>{const e=document.createElement(t);if(x!==undefined)e.textContent=x;return e};
+function draw(){
+  try{localStorage.setItem(key,JSON.stringify(s));localStorage.setItem('budget-cfg',JSON.stringify(cfg))}catch(e){}
+  const t=s.dep.reduce((a,x)=>a+x.m,0),r=Math.round((s.rev-t-cfg.goal)*100)/100;
+  $('reste').textContent=eur(r);$('reste').className=r<0?'neg':'';
+  const jours=new Date(d0.getFullYear(),d0.getMonth()+1,0).getDate()-d0.getDate()+1;
+  $('total').textContent='Dépensé : '+eur(t)+(r>0?'. Soit '+eur(Math.floor(r/jours*100)/100)+' par jour jusqu’à la fin du mois.':'');
+  const g={};s.dep.forEach(x=>g[x.c]=(g[x.c]||0)+x.m);
+  $('cats').replaceChildren(...Object.entries(g).map(([c,v])=>{const d=el('div'),p=el('progress');p.max=t;p.value=v;d.append(el('p',c+' : '+eur(v)+(cfg.lim[c]?' sur '+eur(cfg.lim[c]):'')),p);return d}));
+  $('list').replaceChildren(...(s.dep.length?s.dep.map((x,i)=>{const d=el('div'),b=el('button',x.fid?'Arrêter':'Supprimer');d.className='l';b.onclick=()=>{if(x.fid)cfg.fix=cfg.fix.filter(y=>y.fid!==x.fid);s.dep.splice(i,1);draw()};d.append(el('span',x.nom+' : '+eur(x.m)+(x.fid?' (fixe)':'')),b);return d}):[el('p','Ajoutez votre première dépense ci-dessus.')]));
+  $('alert').replaceChildren(...Object.entries(cfg.lim).filter(([c,l])=>l&&(g[c]||0)>=l*.8).map(([c,l])=>el('p',g[c]>l?'Limite dépassée en '+c+' de '+eur(g[c]-l):'Attention, '+c+' : '+Math.floor(g[c]/l*100)+' % de la limite')));
+  hist();
+  const det=cfg.det||(cfg.det=[]),som=v=>det.filter(x=>x.sens===v).reduce((a,x)=>a+x.m,0);
+  $('dettes').replaceChildren(el('p','On me doit : '+eur(som(1))+'. Je dois : '+eur(som(0))+'.'),...det.map((x,i)=>{const d=el('div'),b=el('button','Remboursée');d.className='l';b.onclick=()=>{det.splice(i,1);draw()};d.append(el('span',(x.sens?x.qui+' me doit ':'Je dois à '+x.qui+' ')+eur(x.m)),b);return d}));
+  const gr=cfg.grp||(cfg.grp={but:0,v:[]}),tot=gr.v.reduce((a,x)=>a+x.m,0),bar=el('progress');bar.max=gr.but||1;bar.value=tot;
+  $('grp').replaceChildren(el('p','Réuni : '+eur(tot)+(gr.but?' sur '+eur(gr.but)+(tot>=gr.but?'. Objectif atteint !':''):'')),bar,...gr.v.map((x,i)=>{const d=el('div'),b=el('button','Supprimer');d.className='l';b.onclick=()=>{gr.v.splice(i,1);draw()};d.append(el('span',x.qui+' : '+eur(x.m)),b);return d}));
+}
+function hist(){
+  let ks=[];try{ks=Object.keys(localStorage).filter(k=>/^budget-\d/.test(k)&&k!==key)}catch(e){}
+  const n=k=>{const [,y,m]=k.split('-');return y*12+ +m};
+  $('hist').replaceChildren(...(ks.length?ks.sort((a,b)=>n(b)-n(a)).map(k=>{const h=read(k,{rev:0,dep:[]}),[,y,m]=k.split('-');return el('p',new Date(y,m-1).toLocaleDateString('fr-FR',{month:'long',year:'numeric'})+' : revenu '+eur(h.rev)+', dépensé '+eur(h.dep.reduce((a,x)=>a+x.m,0)))}):[el('p','Ce mois apparaîtra ici une fois terminé.')]));
+}
+[...$('c').options].forEach(o=>$('lc').add(new Option(o.text)));
+const showLim=()=>$('lim').value=cfg.lim[$('lc').value]||'';
+showLim();$('lc').onchange=showLim;
+$('lim').oninput=e=>{cfg.lim[$('lc').value]=Math.max(0,+e.target.value||0);draw()};
+$('goal').value=cfg.goal||'';
+$('goal').oninput=e=>{cfg.goal=Math.max(0,+e.target.value||0);draw()};
+$('dev').value=cfg.dev||'EUR';
+$('dev').onchange=e=>{cfg.dev=e.target.value;draw()};
+$('dadd').onclick=()=>{const qui=$('dqui').value.trim(),m=+$('dm').value;if(qui&&m>0){cfg.det.push({qui,m,sens:+$('dsens').value});$('dqui').value=$('dm').value='';draw()}};
+$('rev').value=s.rev||'';
+$('gbut').value=(cfg.grp&&cfg.grp.but)||'';
+$('gbut').oninput=e=>{cfg.grp.but=Math.max(0,+e.target.value||0);draw()};
+$('gadd').onclick=()=>{const qui=$('gqui').value.trim(),m=+$('gm').value;if(qui&&m>0){cfg.grp.v.push({qui,m});$('gqui').value=$('gm').value='';draw()}};
+$('rev').oninput=e=>{s.rev=Math.max(0,+e.target.value||0);draw()};
+$('f').onsubmit=e=>{e.preventDefault();const x={nom:$('nom').value,m:+$('m').value,c:$('c').value};if($('fixe').checked){x.fid=Date.now();cfg.fix.push(x)}s.dep.unshift({...x});e.target.reset();draw()};
+draw();
+const base=document.documentElement.dataset.theme;
+const theme=()=>{const t=cfg.theme||base;if(t)document.documentElement.dataset.theme=t;else delete document.documentElement.dataset.theme};
+$('theme').value=cfg.theme||'';theme();
+$('theme').onchange=e=>{cfg.theme=e.target.value;theme();draw()};
+const ouvrir=id=>{['es','ep','et'].forEach(i=>$(i).hidden=i!==id)};
+$('es').firstChild.append($('dev').previousElementSibling,$('dev'));
+function reves(){
+  const l=cfg.reves||(cfg.reves=[]);
+  $('reves').replaceChildren(...l.map((x,i)=>{const d=el('div'),bar=el('progress'),m=el('input'),plus=el('button','Mettre dans le coffre'),sup=el('button','Retirer ce coffre');
+    d.className='coffre';bar.max=x.p;bar.value=x.v;m.type='number';m.min=0;m.placeholder='Montant mis de côté';m.setAttribute('aria-label','Montant pour '+x.n);
+    plus.type=sup.type='button';plus.className='or';
+    plus.onclick=()=>{if(+m.value>0){x.v+=+m.value;draw();reves()}};
+    sup.onclick=()=>{l.splice(i,1);draw();reves()};
+    d.append(el('h2',(x.v>=x.p?'🏆 ':'🔒 ')+x.n),el('p',Math.min(100,Math.floor(x.v/x.p*100))+' % : '+eur(x.v)+' sur '+eur(x.p)),bar,el('p',x.v>=x.p?'Bravo, rêve atteint !':'Encore '+eur(x.p-x.v)),m,plus,sup);return d}));
+}
+$('radd').onclick=()=>{const n=$('rn').value.trim(),pr=+$('rp').value;if(n&&pr>0){(cfg.reves||(cfg.reves=[])).push({n,p:pr,v:0});$('rn').value=$('rp').value='';draw();reves()}};
+$('dev').addEventListener('change',reves);
+reves();
+function defi(){
+  const c=cfg.defi||(cfg.defi={base:100,ok:[]}),n=c.ok.length,tot=c.ok.reduce((a,j)=>a+j*c.base,0);
+  const rang=n>=30?'🏆 Légende':n>=20?'💎 Diamant':n>=10?'🥇 Or':n>=5?'🥈 Argent':'🥉 Bronze';
+  const anneau=el('div'),centre=el('div',rang),grille=el('div'),mise=el('input');
+  anneau.style.cssText='width:13rem;height:13rem;border-radius:50%;margin:1rem auto;padding:.8rem;box-shadow:0 0 40px #f5c45188;background:conic-gradient(#f5c451 '+n*12+'deg,#3a3155 0)';
+  centre.style.cssText='height:100%;border-radius:50%;background:var(--bg);display:grid;place-content:center;font-size:1.4rem;font-weight:800';
+  anneau.append(centre);
+  grille.style.cssText='display:grid;grid-template-columns:repeat(5,1fr);gap:.4rem';
+  for(let j=1;j<=30;j++){const b=el('button',c.ok.includes(j)?'⭐':j);b.type='button';b.setAttribute('aria-pressed',c.ok.includes(j));b.setAttribute('aria-label','Case '+j+' : '+eur(j*c.base));b.style.cssText='margin:0;padding:.7rem 0';if(c.ok.includes(j))b.className='or';else{b.style.background='var(--card)';b.style.color='var(--ink)'}
+    b.onclick=()=>{const i=c.ok.indexOf(j);if(i<0){c.ok.push(j);fete()}else c.ok.splice(i,1);draw();defi()};grille.append(b)}
+  mise.type='number';mise.min=1;mise.value=c.base;mise.setAttribute('aria-label','Mise de base');mise.onchange=()=>{if(+mise.value>0&&!n){c.base=+mise.value;draw()}defi()};mise.disabled=n>0;
+  $('defi').replaceChildren(el('h1','Défi 30 cases'),anneau,el('h2','Mis de côté : '+eur(tot)+' sur '+eur(465*c.base)),el('p','Mise de base (la case 7 vaut 7 fois la mise) :'),mise,grille);
+}
+function fete(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  for(let i=0;i<24;i++){const e=el('div',['✨','🎉','💰','⭐'][i%4]);e.style.cssText='position:fixed;z-index:20;pointer-events:none;top:0;font-size:1.6rem;left:'+Math.random()*95+'vw';document.body.append(e);e.animate([{transform:'translateY(-2rem)'},{transform:'translateY(100vh) rotate(360deg)'}],{duration:900+Math.random()*900,easing:'ease-in'}).onfinish=()=>e.remove()}
+}
+$('dev').addEventListener('change',defi);
+defi();
+const depense=()=>s.dep.reduce((a,x)=>a+x.m,0);
+function outils(){
+  const reste=s.rev-depense()-cfg.goal,p=+$('ach').value;
+  $('rep').textContent=p>0?(p<=reste?'✅ Oui, il vous resterait '+eur(reste-p):'⛔ Pas ce mois-ci : il manque '+eur(p-reste)):'';
+  $('plan').textContent=s.rev?'Besoins : '+eur(s.rev*.5)+'. Envies : '+eur(s.rev*.3)+'. Épargne : '+eur(s.rev*.2)+'.':'Entrez votre revenu dans Accueil.';
+  const f=cfg.fac||(cfg.fac=[]),auj=d0.getDate(),fin=new Date(d0.getFullYear(),d0.getMonth()+1,0).getDate();
+  $('facts').replaceChildren(...f.map((x,i)=>{const d=el('div'),b=el('button','Retirer'),j=Math.min(x.j,fin)-auj;d.className='l';b.type='button';b.onclick=()=>{f.splice(i,1);draw();outils()};d.append(el('span',x.n+' le '+x.j+' : '+(j>0?'dans '+j+' j':j===0?'aujourd’hui !':'date passée ce mois')),b);return d}));
+}
+$('ach').oninput=outils;
+$('fadd').onclick=()=>{const n=$('fn').value.trim(),j=+$('fj').value;if(n&&j>=1&&j<=31){(cfg.fac||(cfg.fac=[])).push({n,j});$('fn').value=$('fj').value='';draw();outils()}};
+$('rap').onclick=()=>{const t=$('rtxt');t.hidden=false;t.value='Mon mois\nRevenu : '+eur(s.rev)+'\nDépenses : '+eur(depense())+'\nÉpargne prévue : '+eur(cfg.goal)+'\nReste : '+eur(s.rev-depense()-cfg.goal);t.select()};
+document.querySelector('[onclick="ouvrir(\'ep\')"]').addEventListener('click',outils);
+$('dev').addEventListener('change',outils);
+outils();
+let sur=0;
+function tire(){$('tsol').textContent=eur(cfg.tir||0);const b=cfg.tbut||0,v=cfg.tir||0;$('tbar').max=b||1;$('tbar').value=b?v:0;$('trest').textContent=b?(v>=b?'🏆 Bravo, budget atteint !':'Encore '+eur(b-v)+' pour atteindre '+eur(b)):'Écrivez le budget que vous voulez atteindre.';$('tcas').textContent='🔨 Casser la tirelire';sur=0}
+$('tadd').onclick=()=>{const m=+$('tm').value;if(m>0){cfg.tir=(cfg.tir||0)+m;$('tm').value='';$('tmsg').textContent='Cling ! Ajouté.';draw();tire();fete()}};
+$('tcas').onclick=()=>{if(!cfg.tir)return;if(!sur){sur=1;$('tcas').textContent='Toucher encore pour casser';return}$('tmsg').textContent='Tirelire cassée : vous aviez '+eur(cfg.tir)+'.';cfg.tir=0;draw();tire()};
+$('dev').addEventListener('change',tire);
+$('tbut').value=cfg.tbut||'';
+$('tbut').oninput=e=>{cfg.tbut=Math.max(0,+e.target.value||0);draw();tire()};
+tire();
+const noms=['Accueil','Dépenses','Bilan','Groupe','Dettes'],tabs={'Dettes':4,'Cotisation de groupe':3,'Nouvelle dépense':1,'Limites par catégorie':2,'Dépenses':1,'Mois passés':2};
+let cur=0;
+for(const e of document.querySelector('main').children){if(e.tagName==='H2')cur=tabs[e.textContent]??(e.textContent==='Par catégorie'?2:0);e.dataset.t=cur}
+const nav=el('nav');
+nav.style.cssText='position:fixed;left:0;right:0;bottom:0;display:flex;gap:.25rem;background:var(--card);padding:.5rem .5rem calc(.5rem + env(safe-area-inset-bottom,0px))';
+const voir=n=>{for(const e of document.querySelector('main').children)e.hidden=+e.dataset.t!==n;[...nav.children].forEach((b,i)=>{b.style.opacity=i===n?1:.55;b.setAttribute('aria-current',i===n)});scrollTo(0,0)};
+noms.forEach((n,i)=>{const b=el('button'),ic=el('div',['🏠','💸','📊','👥','🤝'][i]);ic.style.fontSize='1.5rem';ic.setAttribute('aria-hidden','true');b.append(ic,el('div',n));b.type='button';b.style.cssText='margin:0;font-size:.85rem;padding:.6rem .2rem';b.onclick=()=>voir(i);nav.append(b)});
+document.body.append(nav);document.querySelector('main').style.paddingBottom='6rem';voir(0);
+</script>
+</body>
+</html>
